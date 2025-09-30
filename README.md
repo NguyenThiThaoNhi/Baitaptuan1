@@ -2,10 +2,10 @@
 
 Sau khi hoàn thành môn **Lập trình thiết bị di động**, em mong muốn:
 
-**Nắm vững quy trình phát triển ứng dụng di động**: từ khâu phân tích yêu cầu, thiết kế UI/UX, lập trình tính năng, kết nối API, đến triển khai và kiểm thử.
-**Tự tin xây dựng ứng dụng di động hoàn chỉnh** có thể chạy mượt mà, đáp ứng nhu cầu học tập hoặc các dự án cá nhân.
-**Định hướng nghề nghiệp rõ ràng**: trở thành **Mobile Developer** chuyên sâu, hoặc **Full-stack Developer** với khả năng phát triển ứng dụng đa nền tảng bằng các công nghệ hiện đại như React Native, Flutter.
-**Ứng dụng kiến thức đã học vào thực tiễn**: xây dựng sản phẩm hữu ích phục vụ học tập, đời sống hằng ngày, đồng thời coi đây là nền tảng để tham gia thực tập và tìm kiếm cơ hội việc làm trong ngành CNTT.
+- **Nắm vững quy trình phát triển ứng dụng di động**: từ khâu phân tích yêu cầu, thiết kế UI/UX, lập trình tính năng, kết nối API, đến triển khai và kiểm thử.
+- **Tự tin xây dựng ứng dụng di động hoàn chỉnh**: có thể chạy mượt mà, đáp ứng nhu cầu học tập hoặc các dự án cá nhân.
+- **Định hướng nghề nghiệp rõ ràng**: trở thành **Mobile Developer** chuyên sâu, hoặc **Full-stack Developer** với khả năng phát triển ứng dụng đa nền tảng bằng các công nghệ hiện đại như React Native, Flutter.
+- **Ứng dụng kiến thức đã học vào thực tiễn**: xây dựng sản phẩm hữu ích phục vụ học tập, đời sống hằng ngày, đồng thời coi đây là nền tảng để tham gia thực tập và tìm kiếm cơ hội việc làm trong ngành CNTT.
 
 👉 Nói cách khác, môn học này sẽ giúp em rèn tư duy xây dựng sản phẩm và mở ra định hướng nghề nghiệp lâu dài.
 
