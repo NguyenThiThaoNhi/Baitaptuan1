@@ -1,50 +1,24 @@
-# Welcome to your Expo app 👋
+### Câu 1. Mong muốn và định hướng sau khi học xong môn học
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Sau khi hoàn thành môn **Lập trình thiết bị di động**, em mong muốn:
 
-## Get started
+**Nắm vững quy trình phát triển ứng dụng di động**: từ khâu phân tích yêu cầu, thiết kế UI/UX, lập trình tính năng, kết nối API, đến triển khai và kiểm thử.
+**Tự tin xây dựng ứng dụng di động hoàn chỉnh** có thể chạy mượt mà, đáp ứng nhu cầu học tập hoặc các dự án cá nhân.
+**Định hướng nghề nghiệp rõ ràng**: trở thành **Mobile Developer** chuyên sâu, hoặc **Full-stack Developer** với khả năng phát triển ứng dụng đa nền tảng bằng các công nghệ hiện đại như React Native, Flutter.
+**Ứng dụng kiến thức đã học vào thực tiễn**: xây dựng sản phẩm hữu ích phục vụ học tập, đời sống hằng ngày, đồng thời coi đây là nền tảng để tham gia thực tập và tìm kiếm cơ hội việc làm trong ngành CNTT.
 
-1. Install dependencies
+👉 Nói cách khác, môn học này sẽ giúp em rèn tư duy xây dựng sản phẩm và mở ra định hướng nghề nghiệp lâu dài.
 
-   ```bash
-   npm install
-   ```
+### Câu 2. Lập trình di động trong 10 năm tới có phát triển không?
 
-2. Start the app
+Em tin rằng **lập trình di động chắc chắn sẽ tiếp tục bùng nổ trong ít nhất 10 năm tới**.
 
-   ```bash
-   npx expo start
-   ```
+**Lý do:**
 
-In the output, you'll find options to open the app in a
+1. **Thiết bị di động trở thành trung tâm cuộc sống số:** Điện thoại thông minh gần như là vật bất ly thân của mọi người, thay thế nhiều thiết bị truyền thống.
+2. **Nhu cầu ứng dụng ngày càng tăng cao:** Mọi lĩnh vực như thương mại điện tử, giáo dục, giải trí, thanh toán, y tế… đều cần ứng dụng di động để kết nối với người dùng.
+3. **Công nghệ mới làm “bệ phóng”:** Sự phát triển của **AI, AR/VR, IoT, 5G/6G** sẽ thúc đẩy nhu cầu xây dựng ứng dụng di động thông minh, cá nhân hóa và thời gian thực.
+4. **Xu hướng cross-platform mạnh mẽ:** Các công cụ như React Native, Flutter, Kotlin Multiplatform giúp tiết kiệm chi phí, rút ngắn thời gian phát triển, tăng khả năng tiếp cận thị trường.
+5. **Cơ hội nghề nghiệp rộng mở:** Doanh nghiệp ngày càng ưu tiên kênh di động, nên nhu cầu nhân lực lập trình mobile luôn cao.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+👉 Vì vậy, có thể khẳng định rằng trong 10 năm tới, lập trình di động không chỉ phát triển mạnh mẽ mà còn trở thành một trong những kỹ năng cốt lõi của ngành CNTT.
